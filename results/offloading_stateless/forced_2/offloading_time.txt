@@ -1,0 +1,22 @@
+Manifest=microservices-demo/release/kubernetes-manifests.yaml
+Deployments=frontend productcatalogservice currencyservice emailservice recommendationservice
+Namespace=shop
+
+Start_timestamp=1795691153
+End_timestamp=1795691168
+
+Remote_convergence_seconds=15
+Workload_convergence_seconds=15
+Rollout_observed_seconds=15
+Offload_phase_ready_seconds=0
+
+Selected_remote_pods_count=5
+Selected_local_pods_count=0
+Namespace_remote_pods_count=5
+Namespace_local_pods_count=7
+
+Placement_frontend-bdd4c7796-pn7q7=patient-cloud:remote
+Placement_productcatalogservice-85dbf84f77-m9rk5=patient-cloud:remote
+Placement_currencyservice-755d6c7657-ddpzp=patient-cloud:remote
+Placement_emailservice-d84cd674-l8pvb=patient-cloud:remote
+Placement_recommendationservice-7ffdb758fd-zxlmn=patient-cloud:remote

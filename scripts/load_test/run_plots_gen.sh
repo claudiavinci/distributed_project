@@ -26,7 +26,7 @@ read -r -a USER_LIST <<< "${USERS_LIST}"
 # PATH
 # =====================================
 
-# VENV="$(pwd)/venv"
+VENV="$(pwd)/venv"
 
 NODE_TABLE_SCRIPT="$(pwd)/scripts/analysis/table_nodes_summary.py"
 STATS_TABLE_SCRIPT="$(pwd)/scripts/analysis/table_stats_summary.py"
@@ -44,7 +44,7 @@ LABEL2="Baseline"
 # ATTIVAZIONE VENV
 # =====================================
 
-# source "$VENV/bin/activate"
+source "$VENV/bin/activate"
 
 echo ""
 echo "================================="
