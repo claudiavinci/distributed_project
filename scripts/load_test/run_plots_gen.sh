@@ -37,7 +37,7 @@ PLOT_DIR="${RESULTS_DIR}/plots"
 
 COMPARE_PLOT_DIR="${RESULTS_DIR}/plots"
 RESULTS_COMPARE_DIR="$(pwd)/results/${TEST_COMPARE}/load_test"
-LABEL1="T2"
+LABEL1="T4"
 LABEL2="Baseline"
 
 # =====================================
@@ -53,25 +53,25 @@ echo "================================="
 
 mkdir -p "$PLOT_DIR"
 
-# python3 "$PLOT_SCRIPT" \
-#     --stats "$RESULTS_DIR/stats_summary.csv"\
-#     --nodes "$RESULTS_DIR/prometheus_nodes_summary.csv" \
-#     --pods "$RESULTS_DIR/prometheus_pods_summary.csv" \
-#     --compare-stats "$RESULTS_COMPARE_DIR/stats_summary.csv" \
-#     --compare-nodes "$RESULTS_COMPARE_DIR/prometheus_nodes_summary.csv" \
-#     --label1 "$LABEL1" \
-#     --label2 "$LABEL2" \
-#     --output "$COMPARE_PLOT_DIR"
-
-# echo "Grafici salvati in: $COMPARE_PLOT_DIR"
-
 python3 "$PLOT_SCRIPT" \
     --stats "$RESULTS_DIR/stats_summary.csv"\
     --nodes "$RESULTS_DIR/prometheus_nodes_summary.csv" \
     --pods "$RESULTS_DIR/prometheus_pods_summary.csv" \
-    --output "$PLOT_DIR"
+    --compare-stats "$RESULTS_COMPARE_DIR/stats_summary.csv" \
+    --compare-nodes "$RESULTS_COMPARE_DIR/prometheus_nodes_summary.csv" \
+    --label1 "$LABEL1" \
+    --label2 "$LABEL2" \
+    --output "$COMPARE_PLOT_DIR"
 
-echo "Grafici salvati in: $PLOT_DIR"
+echo "Grafici salvati in: $COMPARE_PLOT_DIR"
+
+# python3 "$PLOT_SCRIPT" \
+#     --stats "$RESULTS_DIR/stats_summary.csv"\
+#     --nodes "$RESULTS_DIR/prometheus_nodes_summary.csv" \
+#     --pods "$RESULTS_DIR/prometheus_pods_summary.csv" \
+#     --output "$PLOT_DIR"
+
+# echo "Grafici salvati in: $PLOT_DIR"
 
 echo ""
 echo "================================="
